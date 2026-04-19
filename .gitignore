@@ -1,0 +1,17 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/instance/lumina.db-journal
+backend/.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Large DB files (Optional: keep if you want evaluators to see your history)
+# backend/instance/lumina.db
